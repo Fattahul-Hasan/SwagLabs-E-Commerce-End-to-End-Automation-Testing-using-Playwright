@@ -15,7 +15,7 @@ Professional end-to-end automation testing framework for SauceDemo using **Playw
 - 🏛️ **Page Object Model** design pattern
 - 🌐 **Multi-browser** support (Chrome, Firefox, WebKit)
 - 🧩 **Custom Fixtures** for code reusability
-- 📈 **TypeScript** with strict mode
+- 📈 **TypeScript** with strict mode.
 
 ---
 

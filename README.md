@@ -156,31 +156,7 @@ npm run codegen             # Interactive Playwright codegen
 
 ---
 
-## 🤝 Contributing
 
-1. Fork the repository
-2. Create feature branch (`git checkout -b feature/feature-name`)
-3. Commit changes (`git commit -m 'Add feature'`)
-4. Push to branch (`git push origin feature/feature-name`)
-5. Open a Pull Request
-
----
-
-## 📝 License
-
-MIT License - see [LICENSE](LICENSE) file
-
----
-
-## 📦 Tech Stack
-
-- **Playwright** 1.60+ - Browser automation
-- **TypeScript** 5.3 - Type-safe JavaScript
-- **Node.js** - JavaScript runtime
-- **ESLint** - Code linting
-- **Prettier** - Code formatting
-
----
 
 ## 💡 Key Metrics
 
